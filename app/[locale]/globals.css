@@ -38,3 +38,19 @@ main {
   color: #666;
   margin-bottom: 3rem;
 }
+
+/* Dark Mode Estilization */
+/* dark mode */
+html.dark .card {
+  background: black;
+  color: white;
+}
+
+html.dark .button {
+  background: black;
+  color: white;
+}
+
+html.dark img {
+  filter: invert(1);
+}

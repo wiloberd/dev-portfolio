@@ -5,6 +5,8 @@ import { Link, usePathname } from '@/i18n/navigation';
 import styles from './Navigation.module.css'
 import { useTranslations } from 'next-intl';
 import LocaleSwitcher from '../LocalSwitcher/LocalSwitcher';
+import ThemeSwitcher from '../ThemeSwitcher/ThemeSwitcher';
+
 
 export default function Navigation() {
   const t = useTranslations("Navigation");
@@ -88,7 +90,10 @@ export default function Navigation() {
             </li>
           </ul>
           <div className={styles.swictherContainer}>
-            {  !isOpen &&  <LocaleSwitcher /> }
+             <div className={isOpen ?  styles.swictherContainerChildDisabled : styles.swictherContainerChild  }>
+                  <LocaleSwitcher /> 
+                  <ThemeSwitcher />
+              </div> 
           </div>
         </div>
       </div>

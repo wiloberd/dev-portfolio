@@ -7,7 +7,7 @@
 }
 
 .container {
-  max-width: 1200px;
+  max-width: 1300px;
   margin: 0 auto;
   padding: 1rem 2rem;
   display: flex;
@@ -36,8 +36,16 @@
   gap: 2rem;
 }
 
+
 .swictherContainer{
   display: flex;
+}
+
+.swictherContainerChild {
+  display: flex;
+  flex-direction: row;
+  gap: .5rem;
+  max-width: min-content;
 }
 
 .link {
@@ -97,9 +105,21 @@
 
   .containerMenuSwitcherLocale {
     display: flex;
+    align-items: center;
     flex-direction: row-reverse;
     gap: 1rem;
   }
+
+  .swictherContainerChildDisabled {
+    z-index: 99;
+  }
+
+  .swictherContainerChild {
+      display: flex;
+      flex-direction: column;
+      gap: .5rem;
+      max-width: min-content;
+    }
 
   .menu {
     position: fixed;
