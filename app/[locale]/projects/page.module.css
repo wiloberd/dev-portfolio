@@ -5,7 +5,7 @@
 }
 
 .card {
-  background: white;
+  background: var(--card-gray);
   border-radius: 12px;
   padding: 2rem;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -23,11 +23,11 @@
 .card h2 {
   font-size: 1.5rem;
   margin-bottom: 0.75rem;
-  color: #364AB0;
+  color: var(--text-secondary);
 }
 
 .card p {
-  color: #666;
+  color: var(--text-primary);
   margin-bottom: 1.5rem;
   line-height: 1.6;
 }

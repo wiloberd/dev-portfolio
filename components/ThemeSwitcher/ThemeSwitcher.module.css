@@ -9,17 +9,22 @@
   gap: 8px;
   padding: 6px 10px;
   border: 1px solid #ddd;
-  background: white;
+  background: var(--card-gray);
   cursor: pointer;
   border-radius: 6px;
 }
+
+.arrow {
+  color: var(--text-secondary);
+}
+
 
 .dropdown {
   position: absolute;
   top: 100%;
   left: 0;
   margin-top: 6px;
-  background: red;
+  background: white;
   border: 1px solid #ddd;
   border-radius: 6px;
   overflow: hidden;
@@ -33,7 +38,8 @@
   gap: 8px;
   padding: 8px 10px;
   width: 100%;
-  background: white;
+  background: var(--card-gray);
+  color: var(--text-secondary);
   border: none;
   cursor: pointer;
   text-align: left;
