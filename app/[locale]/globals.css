@@ -1,5 +1,6 @@
 :root {
   --background: hsl(0, 0%, 98%);
+  --home-bg: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   --card: hsl(0, 0%, 100%);
   --card-primary: hsl(220, 13%, 95%);
   --logo-primary: hsl(229, 76%, 66%);
@@ -12,10 +13,12 @@
   /* --text:hsl(0, 0%, 33%); */
   --text-primary: hsl(222 47% 11%);
   --text-secondary: hsl(0, 0%, 20%);
+  --text-third: hsl(0, 0%, 100%);
 }
 
 html.dark {
   --background:hsl(0, 0%, 21.18%);
+  --home-bg: linear-gradient(135deg, #585656ed 0%, #1b1b1b 100%);
   --card: hsl(0, 0%, 40%);
   --card-primary: hsl(0, 0%, 40%);
   --logo-primary: hsl(0, 1.82%, 67.65%);
