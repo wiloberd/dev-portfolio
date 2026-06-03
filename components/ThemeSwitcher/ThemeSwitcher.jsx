@@ -2,7 +2,7 @@
 
 import {useState, useEffect} from 'react';
 import Image from 'next/image';
-import {useTheme} from 'next-themes';
+import { useTheme } from '@teispace/next-themes';
 import styles from './ThemeSwitcher.module.css';
 
 const themes = [
