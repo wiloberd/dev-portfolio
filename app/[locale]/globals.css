@@ -10,6 +10,7 @@
   --primary: hsl(221 83% 53%);
   --primary-hover: hsl(221 83% 45%);
   --title-primary: hsl(229, 76%, 66%);
+  --link: hsl(229, 76%, 66%);
   /* --text:hsl(0, 0%, 33%); */
   --text-primary: hsl(222 47% 11%);
   --text-secondary: hsl(0, 0%, 20%);
@@ -25,7 +26,8 @@ html.dark {
   --foreground: hsl(210 40% 98%);
   --muted: hsl(215 20% 65%);
   --border: hsl(217 19% 27%);
-  --primary: hsl(217 91% 60%);
+  --primary: hsl(0, 0%, 100%);
+  --link: hsl(229, 76%, 66%);
   --primary-hover: hsl(213 94% 68%);
   /* --text:hsl(0 0% 98%); */
   --title-primary: hsl(222 47% 11%);
