@@ -5,16 +5,18 @@
   justify-content: center;
   min-height: 100vh;
   padding: 2rem;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: var(--home-bg)
 }
 
 /* Contenu centré */
 .heroContent {
   max-width: 800px;
   text-align: center;
-  color: white;
+  color: var(--text-third);
 }
-
+.heroContent h1 {
+  color: var(--text-third);
+}
 /* Titre principal */
 .heroTitle {
   font-size: 3rem;

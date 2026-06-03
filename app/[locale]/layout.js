@@ -5,6 +5,7 @@ import Navigation from "@/components/Navigation/Navigation";
 import Footer from "@/components/Footer/Footer";
 import {NextIntlClientProvider} from 'next-intl';
 import { getMessages, getTranslations } from "next-intl/server";
+import { Providers } from "@/providers/Providers";
 
 // Configurer Inter pour le texte courant
 const inter = Inter({
@@ -37,13 +38,16 @@ export default async function RootLayout({ children, params }) {
     const {locale} = await params;
 
   return (
-    <html lang={locale} className={`${inter.variable} ${poppins.variable}`}>
+    <html lang={locale} suppressHydrationWarning
+    className={`${inter.variable} ${poppins.variable}`}>
       <body className={`${inter.variable}`}>
-      <NextIntlClientProvider messages={messages}>
-          <Navigation />
-            <main>{children}</main>
-          <Footer />
-        </NextIntlClientProvider>
+        <Providers>
+          <NextIntlClientProvider messages={messages}>
+              <Navigation />
+                <main>{children}</main>
+              <Footer />
+            </NextIntlClientProvider>
+        </Providers>
       </body>
     </html>
   );

@@ -1,20 +1,73 @@
+:root {
+  --background: hsl(0, 0%, 98%);
+  --home-bg: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --card: hsl(0, 0%, 100%);
+  --card-primary: hsl(220, 13%, 95%);
+  --logo-primary: hsl(229, 76%, 66%);
+  --foreground: hsl(222 47% 11%);
+  --muted: hsl(215 16% 47%);
+  --border: hsl(214, 53%, 47%);
+  --primary: hsl(221 83% 53%);
+  --primary-hover: hsl(221 83% 45%);
+  --title-primary: hsl(229, 76%, 66%);
+  --link: hsl(229, 76%, 66%);
+  /* --text:hsl(0, 0%, 33%); */
+  --text-primary: hsl(222 47% 11%);
+  --text-secondary: hsl(0, 0%, 20%);
+  --text-third: hsl(0, 0%, 100%);
+}
+
+html.dark {
+  --background:hsl(0, 0%, 21.18%);
+  --home-bg: linear-gradient(135deg, #585656ed 0%, #1b1b1b 100%);
+  --card: hsl(0, 0%, 40%);
+  --card-primary: hsl(0, 0%, 40%);
+  --logo-primary: hsl(0, 1.82%, 67.65%);
+  --foreground: hsl(210 40% 98%);
+  --muted: hsl(215 20% 65%);
+  --border: hsl(217 19% 27%);
+  --primary: hsl(0, 0%, 100%);
+  --link: hsl(229, 76%, 66%);
+  --primary-hover: hsl(213 94% 68%);
+  /* --text:hsl(0 0% 98%); */
+  --title-primary: hsl(222 47% 11%);
+  --text-primary: hsl(0, 1.82%, 67.65%);
+  --text-secondary: hsl(0, 0%, 20%);
+}
+
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-poppins), sans-serif;
-  font-weight: 700;
-}
 
 body {
   font-family: var(--font-inter), sans-serif;
-  font-weight: 400;
+  background: var(--background);
+  color: var(--text-primary);
   line-height: 1.6;
-  color: #333;
-  background-color: #fafafa;
 }
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-poppins), sans-serif;
+  color: var(--title-primary);
+  font-weight: 700;
+}
+
+.title {
+  color: var(--foreground) !important;
+}
+
+.description {
+  color: var(--foreground-secondary);
+}
+
 
 main {
   min-height: 100vh;
@@ -35,6 +88,6 @@ main {
 
 .description {
   font-size: 1.25rem;
-  color: #666;
+  color: var(--text-primary);
   margin-bottom: 3rem;
 }
