@@ -46,6 +46,10 @@
   color: var(--text-primary);
 }
 
+.tags span:hover {
+  color: var(--text-secondary);
+}
+
 .containerViewMore {
   display: flex;
   flex-direction: row;

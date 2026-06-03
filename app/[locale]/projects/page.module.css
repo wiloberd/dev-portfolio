@@ -5,7 +5,7 @@
 }
 
 .card {
-  background: var(--card-gray);
+  background: var(--card);
   border-radius: 12px;
   padding: 2rem;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -39,11 +39,15 @@
 }
 
 .tags span {
-  background: #f0f0f0;
+  background: var(--background);
   padding: 0.375rem 0.75rem;
   border-radius: 20px;
   font-size: 0.875rem;
-  color: #555;
+  color: var(--text-primary);
+}
+
+.tags span:hover {
+  color: var(--text-secondary);
 }
 
 .containerViewMore {
