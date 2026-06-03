@@ -99,6 +99,14 @@
 
 /* Responsive : mobile */
 @media (max-width: 768px) {
+  .nav{
+      background: var(--card);
+  }
+
+  .logo {
+    color: var(--logo-primary);
+  }
+
   .burger {
     display: flex;
   }
@@ -128,7 +136,7 @@
     height: 100vh;
     width: 70%;
     max-width: 300px;
-    background: white;
+    background: var(--card);
     flex-direction: column;
     padding: 5rem 2rem 2rem;
     box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
@@ -142,16 +150,21 @@
   .menu li {
     width: 100%;
   }
-  
 
   .link {
     display: block;
     padding: 1rem;
+    color: var(--title-secondary);
     border-bottom: 1px solid #f0f0f0;
   }
 
-  .active {
-    border-bottom: 2px solid #667eea;
+  .link:hover {
+    color: var(--title-primary);
+  }
+
+.active {
+    color: var(--title-primary);
+    border-bottom: 2px solid var(--title-primary);
   }
 }
 
